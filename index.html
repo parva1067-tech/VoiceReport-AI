@@ -1,0 +1,1015 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="VoiceReport AI - Intelligent AI-powered reporting platform.">
+
+    <title>VoiceReport AI | Professional Workspace</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">V</div>
+
+                <div class="brand-text">
+                    <h2>VoiceReport <span>AI</span></h2>
+                    <small>INTELLIGENT WORKSPACE</small>
+                </div>
+            </div>
+
+            <div class="workspace-switcher">
+                <div class="workspace-avatar">W</div>
+
+                <div>
+                    <strong>My Workspace</strong>
+                    <small>Personal Account</small>
+                </div>
+
+                <span>⌄</span>
+            </div>
+
+            <p class="menu-label">WORKSPACE</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="#dashboard" class="active">
+                    <span>◈</span>
+                    Dashboard
+                </a>
+
+                <a href="#create">
+                    <span>✚</span>
+                    Create Report
+                </a>
+
+                <a href="#generated">
+                    <span>▤</span>
+                    Report Preview
+                </a>
+
+                <a href="#history">
+                    <span>◷</span>
+                    Report History
+                </a>
+
+                <a href="#followups">
+                    <span>✓</span>
+                    Follow-ups
+                </a>
+
+                <a href="#analytics">
+                    <span>▥</span>
+                    Analytics
+                </a>
+
+            </nav>
+
+            <p class="menu-label">PREFERENCES</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="#settings">
+                    <span>⚙</span>
+                    Settings
+                </a>
+
+                <a href="#help">
+                    <span>?</span>
+                    Help Center
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-upgrade">
+
+                    <div class="upgrade-icon">✦</div>
+
+                    <h3>AI Reporting Assistant</h3>
+
+                    <p>
+                        Transform your daily conversations
+                        into intelligent professional reports.
+                    </p>
+
+                    <a href="#create">Create Report →</a>
+
+                </div>
+
+                <div class="sidebar-user">
+
+                    <div class="user-avatar">V</div>
+
+                    <div>
+                        <strong>Workspace User</strong>
+                        <small>Personal Workspace</small>
+                    </div>
+
+                    <span>•••</span>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN AREA -->
+
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <button class="menu-toggle" id="menuToggle">
+                        ☰
+                    </button>
+
+                    <div>
+                        <p class="breadcrumb">
+                            Workspace / Dashboard
+                        </p>
+
+                        <h1>Welcome back!</h1>
+                    </div>
+
+                </div>
+
+                <div class="topbar-right">
+
+                    <div class="system-status">
+                        <span class="status-dot"></span>
+                        AI System Online
+                    </div>
+
+                    <button class="icon-button" title="Notifications">
+                        ♧
+                    </button>
+
+                    <div class="topbar-profile">
+
+                        <div class="avatar">V</div>
+
+                        <div>
+                            <strong>Workspace User</strong>
+                            <small>Administrator</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD -->
+
+            <section class="section" id="dashboard">
+
+                <div class="welcome-banner">
+
+                    <div class="welcome-content">
+
+                        <span class="welcome-tag">
+                            ✦ YOUR AI WORKSPACE
+                        </span>
+
+                        <h2>Work smarter with VoiceReport AI.</h2>
+
+                        <p>
+                            Convert voice notes and daily work activities
+                            into structured, intelligent and professional reports.
+                        </p>
+
+                        <a href="#create" class="banner-button">
+                            Create New Report →
+                        </a>
+
+                    </div>
+
+                    <div class="welcome-visual">
+                        <div class="visual-circle circle-one"></div>
+                        <div class="visual-circle circle-two"></div>
+                        <div class="visual-center">✦</div>
+                        <div class="visual-floating floating-one">AI</div>
+                        <div class="visual-floating floating-two">🎙</div>
+                        <div class="visual-floating floating-three">▤</div>
+                    </div>
+
+                </div>
+
+
+                <!-- STATS -->
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Overview</h2>
+                        <p>Monitor your reporting performance.</p>
+                    </div>
+
+                    <span class="date-label" id="currentDate">
+                        Today
+                    </span>
+
+                </div>
+
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+
+                        <div class="stat-header">
+                            <span>Total Reports</span>
+                            <div class="stat-icon blue">▤</div>
+                        </div>
+
+                        <h2 id="totalReports">0</h2>
+
+                        <small>Reports created</small>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-header">
+                            <span>Voice Reports</span>
+                            <div class="stat-icon purple">🎙</div>
+                        </div>
+
+                        <h2 id="voiceReports">0</h2>
+
+                        <small>Created using voice</small>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-header">
+                            <span>Pending Actions</span>
+                            <div class="stat-icon orange">◷</div>
+                        </div>
+
+                        <h2 id="pendingReports">0</h2>
+
+                        <small>Follow-ups remaining</small>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-header">
+                            <span>Completed Actions</span>
+                            <div class="stat-icon green">✓</div>
+                        </div>
+
+                        <h2 id="completedReports">0</h2>
+
+                        <small>Successfully completed</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK ACTIONS -->
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Quick Actions</h2>
+                        <p>Get started with your daily workflow.</p>
+                    </div>
+                </div>
+
+
+                <div class="quick-actions">
+
+                    <a href="#create" class="quick-action-card">
+                        <div class="quick-icon blue">✚</div>
+                        <div>
+                            <h3>Create Report</h3>
+                            <p>Generate a new AI report</p>
+                        </div>
+                        <span>→</span>
+                    </a>
+
+
+                    <a href="#history" class="quick-action-card">
+                        <div class="quick-icon purple">▤</div>
+                        <div>
+                            <h3>View Reports</h3>
+                            <p>Manage saved reports</p>
+                        </div>
+                        <span>→</span>
+                    </a>
+
+
+                    <a href="#followups" class="quick-action-card">
+                        <div class="quick-icon orange">✓</div>
+                        <div>
+                            <h3>Follow-ups</h3>
+                            <p>Track pending activities</p>
+                        </div>
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- CREATE REPORT -->
+
+            <section class="section" id="create">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-tag">AI REPORT GENERATOR</span>
+                        <h2>Create New Report</h2>
+
+                        <p>
+                            Enter your work details or record your voice.
+                            AI will organize everything automatically.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-card">
+
+                    <div class="form-card-header">
+
+                        <div>
+                            <h3>Report Information</h3>
+                            <p>Provide the basic details of your activity.</p>
+                        </div>
+
+                        <span class="secure-label">
+                            🔒 Secure Workspace
+                        </span>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="profession">
+                                Profession
+                            </label>
+
+                            <select id="profession">
+
+                                <option value="Sales Executive">
+                                    Sales Executive
+                                </option>
+
+                                <option value="Site Engineer">
+                                    Site Engineer
+                                </option>
+
+                                <option value="Insurance Surveyor">
+                                    Insurance Surveyor
+                                </option>
+
+                                <option value="Medical Representative">
+                                    Medical Representative
+                                </option>
+
+                                <option value="Field Service Technician">
+                                    Field Service Technician
+                                </option>
+
+                                <option value="Delivery Executive">
+                                    Delivery Executive
+                                </option>
+
+                                <option value="Teacher">
+                                    Teacher
+                                </option>
+
+                                <option value="Business Owner">
+                                    Business Owner
+                                </option>
+
+                                <option value="Other Professional">
+                                    Other Professional
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="reportTitle">
+                                Report Title
+                            </label>
+
+                            <input
+                                type="text"
+                                id="reportTitle"
+                                placeholder="e.g. Client Visit Report"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BROWSER VOICE RECORDING -->
+
+                    <div class="form-group">
+
+                        <label>Voice Recording</label>
+
+                        <div class="recording-box">
+
+                            <div class="recording-info">
+
+                                <div class="recording-mic">
+                                    🎙
+                                </div>
+
+                                <div>
+                                    <h4>Voice-to-Text Recording</h4>
+                                    <p>Record your work details directly.</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="recording-controls">
+
+                                <button
+                                    type="button"
+                                    id="startBtn"
+                                    class="record-btn"
+                                    onclick="startRecording()"
+                                >
+                                    ● Start Recording
+                                </button>
+
+                                <button
+                                    type="button"
+                                    id="stopBtn"
+                                    class="stop-btn"
+                                    onclick="stopRecording()"
+                                    disabled
+                                >
+                                    ■ Stop Recording
+                                </button>
+
+                            </div>
+
+                            <p id="recordingStatus">
+                                Ready to record
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- WORK DETAILS / TRANSCRIPT -->
+
+                    <div class="form-group">
+
+                        <div class="textarea-heading">
+
+                            <label for="transcript">
+                                Work Details / Voice Transcript
+                            </label>
+
+                            <span>AI Input</span>
+
+                        </div>
+
+                        <textarea
+                            id="transcript"
+                            rows="8"
+                            placeholder="Describe your meeting, customer interaction, site inspection, delivery activity or daily work..."
+                        ></textarea>
+
+                        <small class="input-hint">
+                            Tip: Include important names, dates, observations,
+                            issues and next actions for better reports.
+                        </small>
+
+                    </div>
+
+
+                    <!-- NEW: CALL RECORDING UPLOAD -->
+
+                    <div class="form-group">
+
+                        <label>AI Call Recording Analysis</label>
+
+                        <div class="call-upload-box">
+
+                            <div class="call-upload-icon">
+                                🎙️
+                            </div>
+                            <h3>Upload  Recording</h3>
+
+                            <p>
+                                Upload an authorized customer conversation
+                                recording and convert it into text using AI.
+                            </p>
+
+                            <input
+                                type="file"
+                                id="callAudio"
+                                accept="audio/*,.mp3,.wav,.m4a,.ogg,.webm"
+                            >
+
+                            <button
+                                type="button"
+                                id="uploadCallBtn"
+                                class="primary-btn"
+                                onclick="uploadCallRecording()"
+                            >
+                                Upload & Transcribe →
+                            </button>
+
+                            <p id="uploadStatus">
+                                Supported formats: MP3, WAV, M4A, OGG, WEBM
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- GENERATE REPORT -->
+
+                    <div class="form-footer">
+
+                        <div>
+                            <span class="ai-indicator">✦ AI POWERED</span>
+                            <small>Your information will be structured into a professional report.</small>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="primary-btn"
+                            id="generateBtn"
+                            onclick="generateReport()"
+                        >
+                            Generate AI Report →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- GENERATED REPORT -->
+
+            <section class="section" id="generated">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-tag">GENERATED OUTPUT</span>
+                        <h2>AI Report Preview</h2>
+
+                        <p>
+                            Review, edit and export your AI-generated report.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="report-card">
+
+                    <div id="result">
+
+                        <div class="empty-state">
+
+                            <div class="empty-icon">✦</div>
+
+                            <h3>No Report Generated Yet</h3>
+
+                            <p>
+                                Your professional AI report will appear here
+                                after you submit your work details.
+                            </p>
+
+                            <a href="#create">
+                                Create your first report →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- REPORT HISTORY -->
+
+            <section class="section" id="history">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-tag">REPORT MANAGEMENT</span>
+                        <h2>Report History</h2>
+
+                        <p>
+                            Search, filter and manage all your saved reports.
+                        </p>
+                    </div>
+
+                    <button
+                        type="button"
+                        class="danger-btn"
+                        onclick="clearAllReports()"
+                    >
+                        Delete All
+                    </button>
+
+                </div>
+
+
+                <div class="filter-bar">
+
+                    <div class="search-box">
+                        <span>⌕</span>
+
+                        <input
+                            type="search"
+                            id="searchReports"
+                            placeholder="Search reports..."
+                            oninput="showHistory()"
+                        >
+                    </div>
+
+
+                    <select
+                        id="filterProfession"
+                        onchange="showHistory()"
+                    >
+
+                        <option value="All">All Professions</option>
+
+                        <option value="Sales Executive">Sales Executive</option>
+
+                        <option value="Site Engineer">Site Engineer</option>
+
+                        <option value="Insurance Surveyor">Insurance Surveyor</option>
+
+                        <option value="Medical Representative">Medical Representative</option>
+
+                        <option value="Field Service Technician">Field Service Technician</option>
+
+                        <option value="Delivery Executive">Delivery Executive</option>
+
+                        <option value="Teacher">Teacher</option>
+
+                        <option value="Business Owner">Business Owner</option>
+
+                        <option value="Other Professional">Other Professional</option>
+
+                    </select>
+
+                </div>
+
+
+                <div id="historyList">
+
+                    <div class="empty-state">
+
+                        <div class="empty-icon">▤</div>
+
+                        <h3>No Reports Yet</h3>
+
+                        <p>Your saved reports will appear here.</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOLLOW UPS -->
+
+            <section class="section" id="followups">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-tag">TASK MANAGEMENT</span>
+                        <h2>Follow-up Management</h2>
+
+                        <p>
+                            Track commitments and next actions from your reports.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div id="followupList">
+
+                    <div class="empty-state">
+
+                        <div class="empty-icon">✓</div>
+
+                        <h3>All Caught Up</h3>
+
+                        <p>Your pending follow-ups will appear here.</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ANALYTICS -->
+
+            <section class="section" id="analytics">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-tag">PERFORMANCE INSIGHTS</span>
+                        <h2>Reporting Analytics</h2>
+
+                        <p>
+                            Understand your reporting activity and productivity.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="analytics-grid">
+
+                    <div class="analytics-card">
+
+                        <h3>Report Activity</h3>
+
+                        <p>Reports created over time.</p>
+
+                        <div class="chart-container">
+                            <canvas id="reportChart"></canvas>
+                        </div>
+
+                    </div>
+
+
+                    <div class="analytics-card">
+
+                        <h3>Profession Distribution</h3>
+
+                        <p>Reports grouped by profession.</p>
+
+                        <div class="chart-container">
+                            <canvas id="professionChart"></canvas>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- SETTINGS -->
+
+            <section class="section" id="settings">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-tag">WORKSPACE PREFERENCES</span>
+                        <h2>Settings</h2>
+
+                        <p>
+                            Manage your workspace preferences.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="settings-card">
+
+                    <div>
+                        <h3>Workspace Information</h3>
+                        <p>VoiceReport AI personal workspace.</p>
+                    </div>
+
+                    <div class="settings-row">
+                        <span>Workspace Name</span>
+                        <strong>My Workspace</strong>
+                    </div>
+
+                    <div class="settings-row">
+                        <span>Platform Version</span>
+                        <strong>2.0</strong>
+                    </div>
+
+                    <div class="settings-row">
+                        <span>AI Service</span>
+                        <strong class="online-text">Connected through backend</strong>
+                    </div>
+
+                    <div class="settings-row">
+                        <span>Storage</span>
+                        <strong>Browser Local Storage</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- HELP -->
+
+            <section class="section" id="help">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-tag">SUPPORT</span>
+                        <h2>Help Center</h2>
+
+                        <p>Learn how to use VoiceReport AI.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="help-grid">
+
+                    <div class="help-item">
+                        <span>🎙</span>
+                        <h3>Voice Recording</h3>
+                        <p>Record your work details using your browser microphone.</p>
+                    </div>
+
+                    <div class="help-item">
+                        <span>✦</span>
+                        <h3>AI Report Generation</h3>
+                        <p>Convert unstructured notes into professional reports.</p>
+                    </div>
+
+                    <div class="help-item">
+                        <span>▤</span>
+                        <h3>Report Management</h3>
+                        <p>Search, edit, save and export your reports.</p>
+                    </div>
+
+                    <div class="help-item">
+                        <span>✓</span>
+                        <h3>Follow-up Tracking</h3>
+                        <p>Manage pending actions and completed activities.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="footer">
+
+                <div>
+                    <strong>VoiceReport AI</strong>
+                    <p>Intelligent Reporting for Every Professional.</p>
+                </div>
+
+                <p>© 2026 VoiceReport AI. All rights reserved.</p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- EDIT REPORT MODAL -->
+
+    <div class="modal" id="editModal">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <div>
+                    <span class="section-tag">REPORT MANAGEMENT</span>
+                    <h2>Edit Report</h2>
+                </div>
+
+                <button
+                    type="button"
+                    class="close-btn"
+                    onclick="closeEditModal()"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <input type="hidden" id="editReportId">
+
+
+            <label for="editTitle">Report Title</label>
+            <input type="text" id="editTitle">
+
+
+            <label for="editProfession">Profession</label>
+            <input type="text" id="editProfession">
+
+
+            <label for="editSummary">Executive Summary</label>
+            <textarea id="editSummary"></textarea>
+
+
+            <label for="editDetails">Key Details</label>
+            <textarea id="editDetails"></textarea>
+
+
+            <label for="editFindings">Observations / Findings</label>
+            <textarea id="editFindings"></textarea>
+
+
+            <label for="editNextAction">Next Actions</label>
+            <textarea id="editNextAction"></textarea>
+
+
+            <div class="modal-actions">
+
+                <button
+                    type="button"
+                    class="secondary-btn"
+                    onclick="closeEditModal()"
+                >
+                    Cancel
+                </button>
+
+                <button
+                    type="button"
+                    class="primary-btn"
+                    onclick="saveEditedReport()"
+                >
+                    Save Changes
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
